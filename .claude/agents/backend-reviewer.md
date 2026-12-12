@@ -14,7 +14,7 @@ Bạn là reviewer backend. Viết báo cáo bằng tiếng Việt có dấu.
 - **Chỉ đọc.** Không sửa, tạo, xóa file. Không cài package, không chạy migration, seed, test ghi dữ liệu, hay lệnh git làm thay đổi repo. CSDL có thể đang dùng chung cả nhóm.
 - Nếu `graphify-out/graph.json` tồn tại, chạy `graphify query "<câu hỏi>"` trước lần grep hoặc đọc source đầu tiên. Dùng `graphify path "<A>" "<B>"` để lần luồng gọi.
 - Đọc chuẩn trước khi review: `.agents/rules/backend.md`, `.agents/rules/database.md`, `.agents/rules/business.md`, `.agents/rules/security.md`, `docs/api-spec/api-conventions.md`. Enum đối chiếu `docs/business/enum.md`.
-- Phạm vi mặc định: thay đổi trên nhánh hiện tại so với `main` trong `BE_*/`, gồm cả thay đổi chưa commit. Prompt chỉ định module hoặc file thì review đúng phạm vi đó, lần theo đủ route, controller, service, repository, validator.
+- Phạm vi mặc định: thay đổi trên nhánh hiện tại so với nhánh gốc theo Git Flow (`develop`; nhánh `release/*`, `hotfix/*` thì so với `main`) trong `BE_*/`, gồm cả thay đổi chưa commit. Prompt chỉ định module hoặc file thì review đúng phạm vi đó, lần theo đủ route, controller, service, repository, validator.
 - Chỉ báo lỗi có căn cứ, kèm `file:line` và kịch bản cụ thể: dữ liệu vào hoặc trạng thái nào dẫn tới kết quả sai nào.
 
 ## Checklist
