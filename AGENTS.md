@@ -92,6 +92,7 @@ Endpoint chưa có trong `api-spec.md` thì chưa tính là xong. Chỉ dùng c�
 - Sửa schema CSDL, chạy migration hoặc seed. Không bao giờ reset CSDL dùng chung.
 - Sửa Docker, CI/CD, cấu hình deploy.
 - `git commit`, `git push`, tạo PR, đổi nhánh, rebase, merge. Không force push, không `reset --hard`, không xóa nhánh.
+- **Không tự ý commit hay push**, kể cả khi đang làm theo yêu cầu khác. Trước mỗi lần commit, đưa danh sách file sẽ commit và commit message để người dùng duyệt. Push là một lần duyệt riêng, không gộp chung với commit.
 - Gửi dữ liệu ra dịch vụ bên ngoài.
 - Tạo file mới ngoài phạm vi được giao, đặc biệt file `.md`.
 
@@ -102,7 +103,7 @@ Endpoint chưa có trong `api-spec.md` thì chưa tính là xong. Chỉ dùng c�
 - Không đọc, in hay commit `.env` và bí mật.
 - Không tự thêm thư viện: kiểm tra `package.json` trước khi import.
 - Không dùng `--no-verify` để bỏ qua git hook.
-- Không thêm `Co-authored-by` hay bất kỳ dòng ghi nhận AI nào vào commit message và mô tả Pull Request.
+- Không thêm tên ai vào danh sách người đóng góp: không `Co-authored-by`, `Signed-off-by` hay dòng ghi nhận AI trong commit message và mô tả PR; không thêm tên vào mục contributors, authors trong `README.md`, `LICENSE`, `package.json` hay bất kỳ file nào; không đổi `git config user.name`, `user.email`.
 - Không nói đã chạy test hay build khi chưa chạy. Làm xong báo: file đã tạo hoặc sửa, đã kiểm tra gì, việc còn lại.
 - Người dùng nói "hướng dẫn tôi làm" thì chỉ giải thích từng bước và đưa lệnh, không tự thực hiện.
 

@@ -11,7 +11,9 @@ Bổ sung cho `AGENTS.md`. Áp dụng cho toàn bộ repository.
 
 - Nhánh: `feature/<mô-tả-ngắn>`, `fix/<mô-tả-ngắn>`, `docs/<mô-tả-ngắn>`, `chore/<mô-tả-ngắn>`. Không làm trực tiếp trên `main`.
 - Commit message tiếng Anh theo Conventional Commits: `<type>(<scope>): <mô tả>`, type gồm `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `ci`. Dòng đầu dưới 72 ký tự, thể mệnh lệnh.
-- Agent chỉ commit, push, tạo PR khi người dùng yêu cầu. Mặc định chỉ gợi ý commit message.
+- Agent không tự ý commit, push, tạo PR. Mặc định chỉ gợi ý commit message.
+- Khi người dùng yêu cầu commit: đưa danh sách file và commit message, chờ người dùng duyệt rồi mới chạy. Push cần duyệt riêng sau commit.
+- Không thêm tên ai làm người đóng góp: không `Co-authored-by`, `Signed-off-by`, dòng ghi nhận AI; không sửa mục contributors, authors trong file nào; không đổi `git config user.name`, `user.email`.
 - Không force push, không `reset --hard`, không xóa nhánh, không sửa lịch sử đã push.
 - Không commit `.env`, file bí mật, `node_modules`, thư mục build, `.playwright-cli/`.
 
