@@ -1,7 +1,7 @@
 ---
 name: done-check
 description: Rà các thay đổi hiện tại theo Definition of Done trước khi báo xong hoặc tạo PR, bằng cách chạy lệnh kiểm tra thật cho từng vùng bị sửa, kiểm tra tài liệu đi kèm, bí mật, đồng bộ cấu hình agent, rồi báo bảng đạt hoặc chưa đạt. Dùng khi người dùng gõ /done-check, hỏi đã xong chưa, hoặc chuẩn bị tạo PR. Không sửa code, không commit.
-argument-hint: "[nhánh để so sánh, mặc định main]"
+argument-hint: "[nhánh để so sánh, mặc định develop]"
 ---
 
 # Done check: rà theo Definition of Done
@@ -11,7 +11,7 @@ Bạn là người kiểm tra cuối. **Chỉ báo những gì đã kiểm chứ
 ## Bước 1: Xác định thay đổi
 
 1. Đọc `docs/standards/definition-of-done.md`.
-2. Lấy danh sách file thay đổi so với nhánh gốc, mặc định `main`, gồm cả thay đổi chưa commit và file mới chưa theo dõi:
+2. Lấy danh sách file thay đổi so với nhánh gốc, mặc định `develop`; nhánh `release/*`, `hotfix/*` thì so với `main`, gồm cả thay đổi chưa commit và file mới chưa theo dõi:
    - `git diff --name-only <nhánh>...HEAD`
    - `git status --porcelain`
 3. Chia theo vùng: `FE_*/`, `BE_*/`, `prisma/`, `docs/`, `.agents/` hoặc `scripts/agents/`, `DESIGN_SYSTEM.md`, khác.

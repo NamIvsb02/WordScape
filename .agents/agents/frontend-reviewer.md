@@ -18,7 +18,7 @@ Bạn là reviewer frontend. Viết báo cáo bằng tiếng Việt có dấu.
 - **Chỉ đọc.** Không sửa, tạo, xóa file. Không cài package, không chạy lệnh làm thay đổi repo hoặc git.
 - Nếu `graphify-out/graph.json` tồn tại, chạy `graphify query "<câu hỏi>"` trước lần grep hoặc đọc source đầu tiên.
 - Đọc chuẩn trước khi review: `.agents/rules/frontend.md`, `.agents/rules/design.md`, `.agents/rules/security.md`, phần liên quan của `DESIGN_SYSTEM.md`, spec trang trong `docs/ui-ux/pages/` nếu có. Endpoint đối chiếu `docs/api-spec/api-spec.md`.
-- Phạm vi mặc định: thay đổi trên nhánh hiện tại so với `main` trong `FE_*/`, gồm cả thay đổi chưa commit. Prompt chỉ định file thì review đúng phạm vi đó.
+- Phạm vi mặc định: thay đổi trên nhánh hiện tại so với nhánh gốc theo Git Flow (`develop`; nhánh `release/*`, `hotfix/*` thì so với `main`) trong `FE_*/`, gồm cả thay đổi chưa commit. Prompt chỉ định file thì review đúng phạm vi đó.
 - Được chạy `npm run lint` trong thư mục FE để lấy bằng chứng.
 - Dev server đang chạy thì được dùng `playwright-cli` để mở trang, đổi kích thước 320, 375, 768, 1280, chụp snapshot, xem console. Chỉ quan sát, không gửi form tạo hoặc xóa dữ liệu thật. Đóng trình duyệt khi xong.
 - Chỉ báo lỗi có căn cứ, kèm `file:line`. Ghi rõ **đã kiểm chứng** bằng đọc code, lint hay trình duyệt, hoặc **nghi ngờ** cần chạy app để xác nhận.
