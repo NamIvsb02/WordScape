@@ -7,6 +7,7 @@ Mọi script viết bằng Node.js, không cần cài package, chạy được t
 | `setup.mjs` | Mới clone repo hoặc mới thêm thư mục `FE_*`, `BE_*` | `node scripts/setup.mjs`, thêm `--dry-run` để xem trước |
 | `sync-agents.mjs` | Sau khi sửa `.agents/` hoặc `scripts/agents/` | `node scripts/sync-agents.mjs`, thêm `--check` để chỉ kiểm tra |
 | `design/contrast.mjs` | Sau khi đổi màu trong `DESIGN_SYSTEM.md` | `node scripts/design/contrast.mjs`, hoặc truyền hai mã màu để đo nhanh |
+| `design/slop-scan.mjs` | Sau khi sửa giao diện, trước khi báo xong | `node scripts/design/slop-scan.mjs [đường dẫn]`, thêm `--list-rules` để xem luật, `--json` để lấy kết quả máy đọc |
 | `agents/guard-command.mjs` | Antigravity tự gọi qua `.agents/hooks.json` trước mỗi lệnh | Không chạy tay |
 
 | File cấu hình | Nội dung |

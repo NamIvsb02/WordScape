@@ -39,6 +39,7 @@ Theo `.agents/rules/frontend.md` và `.agents/rules/design.md`:
 - Gọi API qua `src/api/`. Hàm API chưa có thì thêm vào file API của module.
 - Đủ trạng thái đang tải, rỗng, lỗi, không đủ quyền như spec.
 - Chỉ dùng token, icon, preset có trong `DESIGN_SYSTEM.md` và spec.
+- Bám mức tay nghề tối thiểu trong `.agents/skills/anti-slop/references/craft.md`. Trang lớn hoặc trang công khai thì chạy `/anti-slop <trang> brief` trước khi dựng.
 
 ## Bước 4: Kiểm tra
 
@@ -50,8 +51,9 @@ Theo `.agents/rules/frontend.md` và `.agents/rules/design.md`:
    - Đi qua từng tiêu chí nghiệm thu: bấm nút, điền form, xem thông báo.
    - `playwright-cli console`: không có lỗi.
    - `playwright-cli close` khi xong.
-3. Chạy bảng kiểm tra trong `.agents/rules/design.md`.
-4. Không chạy được bước nào thì báo rõ lý do, không giả kết quả.
+3. Chạy bảng kiểm tra trong `.agents/rules/design.md`, gồm `node scripts/design/slop-scan.mjs` trên các file của trang.
+4. Gợi ý người dùng chạy `/anti-slop <trang>` để rà và chấm cả trang trước khi báo xong.
+5. Không chạy được bước nào thì báo rõ lý do, không giả kết quả.
 
 ## Bước 5: Cập nhật tài liệu
 

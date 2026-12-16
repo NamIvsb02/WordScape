@@ -66,5 +66,5 @@ Bộ template chuẩn mực dành cho Tech Lead, Kỹ sư phần mềm và AI Ag
    `gh repo create <ten-du-an> --private --template NamIvsb02/project-template --clone`.
 2. **Chuẩn bị máy:** `node scripts/setup.mjs`. Chi tiết ở [SETUP.md](SETUP.md).
 3. **Làm theo các giai đoạn trong [KIT.md](KIT.md)** bằng skill trong Antigravity hoặc Claude Code:
-   `/kickoff` → `/tech-decision` → `/architecture` → `/design-system` → `/new-module`, `/page-spec` → `/done-check`.
+   `/kickoff` → `/tech-decision` → `/architecture` → `/design-system` → `/new-module`, `/page-spec` → `/anti-slop` → `/done-check`.
 4. Đọc lại tài liệu agent soạn, tự đổi `status: draft` thành `approved` khi đã ổn.

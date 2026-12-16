@@ -20,6 +20,7 @@ paths:
 2. Đọc phần liên quan trong `DESIGN_SYSTEM.md`: màu, typography, component, chuyển động, responsive.
 3. Đọc spec trang trong `docs/ui-ux/pages/` và ảnh thiết kế nếu có.
 4. Tìm component có sẵn trong `components/ui` và `components/common` trước khi viết mới.
+5. Dựng trang mới hoặc làm lại bố cục thì đọc `.agents/skills/anti-slop/references/craft.md`: mức tay nghề tối thiểu về chữ, màu, khoảng cách, trạng thái, chuyển động, câu chữ.
 
 ## Khi viết
 
@@ -39,6 +40,7 @@ paths:
 | Trạng thái | Có đang tải, rỗng, lỗi; nút gọi API có `disabled` và loading |
 | Responsive | Mở bằng `playwright-cli`: không tràn ngang ở 320px; chụp snapshot ở 375px, 768px, 1280px |
 | Truy cập | Vùng chạm 44px, focus nhìn thấy được, Esc đóng hộp thoại, nút chỉ có icon có nhãn |
+| AI slop | `node scripts/design/slop-scan.mjs <file hoặc thư mục vừa sửa>` không còn `LỖI`; mỗi `CẢNH` hoặc được sửa, hoặc có `anti-slop-ignore` kèm lý do |
 | Tương phản | Thêm cặp màu chữ trên nền mới thì thêm vào `contrast` trong frontmatter và chạy `node scripts/design/contrast.mjs` |
 
 Code đang lệch design system ngoài phạm vi được giao thì báo lại, không tự sửa.

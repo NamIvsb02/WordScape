@@ -1,6 +1,6 @@
 ---
 status: draft
-updated: 2026-12-08
+updated: 2026-12-14
 name: ""
 description: ""
 source: "FE_<Tên>/src/assets/styles/theme.css"
@@ -215,5 +215,11 @@ _Chưa điền._
 - Icon trang trí vô nghĩa ở mọi tiêu đề, emoji thay icon.
 - Hiệu ứng phô diễn: nảy, xoay, lặp liên tục.
 - Bỏ qua chữ quá dài, danh sách rỗng, mạng chậm, lỗi.
+- Chữ tô gradient, quầng sáng mờ sau nội dung, bóng phát sáng, kính mờ khắp nơi.
+- Nhãn chữ hoa nhỏ phía trên mọi tiêu đề, nhãn đánh số 01, 02, 03 trang trí.
+- Hàng 3 thẻ giống hệt nhau gồm icon, tiêu đề, một câu.
+- Câu chữ quảng cáo sáo rỗng, số liệu và đánh giá bịa, nội dung giữ chỗ như "Lorem ipsum", "Nguyễn Văn A".
+
+Danh mục đầy đủ ở `.agents/skills/anti-slop/references/slop-catalog.md`. Quét mã bằng `node scripts/design/slop-scan.mjs`, rà và chấm cả trang bằng `/anti-slop`. Mẫu nào trong danh mục mà dự án chủ động chọn thì ghi vào "Riêng dự án" kèm lý do, để không bị tính là lỗi.
 
 **Riêng dự án:** _Chưa điền._

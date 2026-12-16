@@ -20,12 +20,14 @@ Quy ước chung cho mọi AI agent làm việc trong repo này. Nền tảng ch
 | Skill            | Dùng khi                                                          |
 | ---------------- | ----------------------------------------------------------------- |
 | `kickoff`        | Bắt đầu dự án mới: phỏng vấn để chốt sản phẩm, nghiệp vụ, vai trò |
+| `challenge`      | Phản biện tài liệu mỗi giai đoạn trước khi duyệt: truy vết, tìm lỗ hổng, hỏi ngược |
 | `tech-decision`  | Chọn công nghệ: điền `STACK.md` từ preset hoặc từ đầu, viết ADR   |
 | `architecture`   | Soạn nháp kiến trúc, module, ERD, khung API từ tài liệu đã duyệt  |
 | `adr`            | Ghi một quyết định kỹ thuật hoặc thay thế ADR đã chốt             |
 | `new-module`     | Thêm module: đặc tả API, duyệt, rồi mới code các tầng             |
 | `design-system`  | Chốt bản sắc, màu, font, hình khối, chuyển động; kiểm tra tương phản |
 | `page-spec`      | Viết spec trang, duyệt, dựng trang, kiểm tra bằng trình duyệt      |
+| `anti-slop`      | Rà và chấm giao diện để không nhìn ra là AI làm, sửa trong phạm vi design system |
 | `done-check`     | Rà thay đổi theo Definition of Done trước khi báo xong hoặc tạo PR |
 | `playwright-cli` | Mở trình duyệt thật để kiểm tra trang, luồng, chụp snapshot       |
 
